@@ -6,6 +6,10 @@ This repository holds my personal website and blog built with [SvelteKit](https:
 
 ## Project setup and usage
 
+### Requirements
+
+This project needs Node.js 24. Run `nvm use` to switch to the version in `.nvmrc`.
+
 ### Install dependencies
 
 ```bash

@@ -11,6 +11,9 @@
 		"email": "bugs@hendrikharlichs.de"
 	},
 	"homepage": "https://github.com/hendrikmitk/hendrikharlichs#readme",
+	"engines": {
+		"node": "24.x"
+	},
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",

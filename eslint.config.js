@@ -43,6 +43,8 @@ export default [
 			'.vercel/',
 			'dist/',
 			'node_modules/',
+			'playwright-report/',
+			'test-results/',
 			'*.config.js'
 		]
 	}

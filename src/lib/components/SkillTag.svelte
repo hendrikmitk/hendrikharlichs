@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Skill } from '$lib/types/job';
+	import type { Skill } from '#lib/types/job.ts';
 
 	export let skill: Skill;
 </script>

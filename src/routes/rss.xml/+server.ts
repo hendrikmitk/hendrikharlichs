@@ -1,7 +1,7 @@
-import { siteTitle, siteBaseUrl } from '$lib/config';
-import { description } from '$lib/data';
-import type { Post } from '$lib/types';
-import { getPosts } from '$lib/utils';
+import { siteTitle, siteBaseUrl } from '#lib/config.ts';
+import { description } from '#lib/data/index.ts';
+import type { Post } from '#lib/types/index.ts';
+import { getPosts } from '#lib/utils/index.ts';
 
 export const prerender = true;
 

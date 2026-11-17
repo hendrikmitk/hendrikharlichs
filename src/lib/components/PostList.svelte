@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Post } from '$lib/types';
-	import PostPreview from '$lib/components/PostPreview.svelte';
+	import type { Post } from '#lib/types/index.ts';
+	import PostPreview from '#lib/components/PostPreview.svelte';
 
 	export let posts: Post[];
 </script>

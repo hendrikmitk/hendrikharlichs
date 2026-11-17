@@ -1,4 +1,4 @@
-import type { Employer } from '$lib/types';
+import type { Employer } from '#lib/types/index.ts';
 
 export const jobs: Employer[] = [
 	{

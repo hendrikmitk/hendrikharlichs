@@ -1,10 +1,10 @@
 <script>
-	import { navItems } from '$lib/config';
-	import { isMenuOpen } from '$lib/store';
-	import { closeMenuIfOpen, removeScrollLock } from '$lib/utils';
-	import Hamburger from '$lib/components/Hamburger.svelte';
-	import HeaderLink from '$lib/components/HeaderLink.svelte';
-	import HeaderLogo from '$lib/components/HeaderLogo.svelte';
+	import { navItems } from '#lib/config.ts';
+	import { isMenuOpen } from '#lib/store.ts';
+	import { closeMenuIfOpen, removeScrollLock } from '#lib/utils/index.ts';
+	import Hamburger from '#lib/components/Hamburger.svelte';
+	import HeaderLink from '#lib/components/HeaderLink.svelte';
+	import HeaderLogo from '#lib/components/HeaderLogo.svelte';
 
 	const handleWindowResize = () => {
 		if ($isMenuOpen && window.innerWidth > 688) {

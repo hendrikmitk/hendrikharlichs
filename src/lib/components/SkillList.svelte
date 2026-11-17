@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Skill } from '$lib/types/job';
-	import SkillTag from '$lib/components/SkillTag.svelte';
+	import type { Skill } from '#lib/types/job.ts';
+	import SkillTag from '#lib/components/SkillTag.svelte';
 
 	export let skills: Skill[];
 

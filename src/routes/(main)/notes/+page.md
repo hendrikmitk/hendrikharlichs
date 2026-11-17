@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { siteTitle } from '$lib/config';
-  import { description } from '$lib/data';
-  import type { Post } from '$lib/types';
-  import PostList from '$lib/components/PostList.svelte';
+	import { siteTitle } from '#lib/config.ts';
+  import { description } from '#lib/data/index.ts';
+  import type { Post } from '#lib/types/index.ts';
+  import PostList from '#lib/components/PostList.svelte';
 
 	export let data;
 

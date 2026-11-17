@@ -1,5 +1,5 @@
 <script>
-	import { isMenuOpen } from '$lib/store';
+	import { isMenuOpen } from '#lib/store.ts';
 </script>
 
 <svg

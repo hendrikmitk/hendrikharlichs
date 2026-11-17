@@ -1,5 +1,5 @@
 <script>
-	import Wireframe from '$lib/components/Wireframe.svelte';
+	import Wireframe from '#lib/components/Wireframe.svelte';
 </script>
 
 <Wireframe>

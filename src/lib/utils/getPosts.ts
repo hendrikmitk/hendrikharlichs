@@ -1,4 +1,4 @@
-import type { Post } from '$lib/types';
+import type { Post } from '#lib/types/index.ts';
 
 import { readingTime as readingTimeEstimator } from 'reading-time-estimator';
 

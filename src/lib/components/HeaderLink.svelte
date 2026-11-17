@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { currentPage } from '$lib/store';
-	import { closeMenuIfOpen, removeScrollLock } from '$lib/utils';
+	import { currentPage } from '#lib/store.ts';
+	import { closeMenuIfOpen, removeScrollLock } from '#lib/utils/index.ts';
 
 	export let href: string;
 

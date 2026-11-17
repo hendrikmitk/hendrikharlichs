@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { siteTitle } from '$lib/config';
-	import { description } from '$lib/data';
-	import type { Employer } from '$lib/types';
-	import JobItem from '$lib/components/JobItem.svelte';
+	import { siteTitle } from '#lib/config.ts';
+	import { description } from '#lib/data/index.ts';
+	import type { Employer } from '#lib/types/index.ts';
+	import JobItem from '#lib/components/JobItem.svelte';
 
 	export let data;
 

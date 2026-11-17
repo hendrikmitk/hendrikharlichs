@@ -1,9 +1,9 @@
 <script lang="ts">
-	import type { Employer } from '$lib/types';
-	import { formatDate } from '$lib/utils';
-	import SkillList from '$lib/components/SkillList.svelte';
-	import CalendarIcon from '$lib/icons/Calendar.svelte';
-	import LocationIcon from '$lib/icons/Location.svelte';
+	import type { Employer } from '#lib/types/index.ts';
+	import { formatDate } from '#lib/utils/index.ts';
+	import SkillList from '#lib/components/SkillList.svelte';
+	import CalendarIcon from '#lib/icons/Calendar.svelte';
+	import LocationIcon from '#lib/icons/Location.svelte';
 
 	export let job: Employer;
 </script>

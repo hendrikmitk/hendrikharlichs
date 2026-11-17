@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { Post } from '$lib/types';
-	import { formatDate } from '$lib/utils';
-	import PostIcon from '$lib/icons/Post.svelte';
+	import type { Post } from '#lib/types/index.ts';
+	import { formatDate } from '#lib/utils/index.ts';
+	import PostIcon from '#lib/icons/Post.svelte';
 
 	export let post: Post;
 

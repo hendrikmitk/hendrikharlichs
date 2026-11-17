@@ -1,6 +1,6 @@
 <script>
-	import { isMenuOpen } from '$lib/store';
-	import { toggleScrollLock } from '$lib/utils';
+	import { isMenuOpen } from '#lib/store.ts';
+	import { toggleScrollLock } from '#lib/utils/index.ts';
 
 	const toggleIsMenuOpen = () => {
 		isMenuOpen.set(!$isMenuOpen);

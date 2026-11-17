@@ -8,7 +8,7 @@ draft: false
 ---
 
 <script>
-  import Callout from '$lib/components/Callout.svelte'
+  import Callout from '#lib/components/Callout.svelte'
 </script>
 
 Every now and then, you find yourself in a situation where you have to set up a new computer – either because you change jobs or because your old machine has stopped working. For VS Code, which I use for private side projects and as a secondary IDE alongside PhpStorm in my everyday work, I would (among other things) like to transfer the installed extensions.

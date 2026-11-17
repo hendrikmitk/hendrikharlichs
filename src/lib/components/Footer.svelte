@@ -1,12 +1,12 @@
 <script lang="ts">
-	import FooterIcon from '$lib/components/FooterIcon.svelte';
-	import GithubIcon from '$lib/icons/Github.svelte';
-	import LinkedinIcon from '$lib/icons/Linkedin.svelte';
-	import MailIcon from '$lib/icons/Mail.svelte';
-	import MastodonIcon from '$lib/icons/Mastodon.svelte';
-	import RssIcon from '$lib/icons/Rss.svelte';
-	import StackOverflowIcon from '$lib/icons/StackOverflow.svelte';
-	import StravaIcon from '$lib/icons/Strava.svelte';
+	import FooterIcon from '#lib/components/FooterIcon.svelte';
+	import GithubIcon from '#lib/icons/Github.svelte';
+	import LinkedinIcon from '#lib/icons/Linkedin.svelte';
+	import MailIcon from '#lib/icons/Mail.svelte';
+	import MastodonIcon from '#lib/icons/Mastodon.svelte';
+	import RssIcon from '#lib/icons/Rss.svelte';
+	import StackOverflowIcon from '#lib/icons/StackOverflow.svelte';
+	import StravaIcon from '#lib/icons/Strava.svelte';
 
 	const currentYear: number = new Date().getFullYear();
 </script>

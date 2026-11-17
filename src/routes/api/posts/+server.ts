@@ -1,4 +1,4 @@
-import { getPosts } from '$lib/utils';
+import { getPosts } from '#lib/utils/index.ts';
 import { json } from '@sveltejs/kit';
 
 export const GET = () => {

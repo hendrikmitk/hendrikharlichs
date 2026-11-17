@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { defaultAuthor, siteTitle } from '$lib/config';
-	import { formatDate } from '$lib/utils';
+	import { defaultAuthor, siteTitle } from '#lib/config.ts';
+	import { formatDate } from '#lib/utils/index.ts';
 
 	export let data;
 

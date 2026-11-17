@@ -1,5 +1,5 @@
 <script lang="ts">
-	import ChevronUp from '$lib/icons/ChevronUp.svelte';
+	import ChevronUp from '#lib/icons/ChevronUp.svelte';
 
 	let hidden = true;
 	let showOnPx = 360;

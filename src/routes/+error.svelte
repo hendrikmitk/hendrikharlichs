@@ -1,8 +1,8 @@
 <script>
-	import Wireframe from '$lib/components/Wireframe.svelte';
+	import Wireframe from '#lib/components/Wireframe.svelte';
 
-	import { siteTitle } from '$lib/config';
-	import { description } from '$lib/data';
+	import { siteTitle } from '#lib/config.ts';
+	import { description } from '#lib/data/index.ts';
 </script>
 
 <svelte:head>

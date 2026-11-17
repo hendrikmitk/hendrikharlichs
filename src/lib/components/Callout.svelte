@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Error from '$lib/icons/Error.svelte';
-	import Info from '$lib/icons/Info.svelte';
-	import Warning from '$lib/icons/Warning.svelte';
+	import Error from '#lib/icons/Error.svelte';
+	import Info from '#lib/icons/Info.svelte';
+	import Warning from '#lib/icons/Warning.svelte';
 
 	export let type: 'error' | 'info' | 'warning' = 'info';
 </script>

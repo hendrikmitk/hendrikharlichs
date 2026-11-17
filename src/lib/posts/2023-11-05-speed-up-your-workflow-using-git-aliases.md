@@ -8,7 +8,7 @@ draft: false
 ---
 
 <script>
-  import Callout from '$lib/components/Callout.svelte'
+  import Callout from '#lib/components/Callout.svelte'
 </script>
 
 Being todays most popular version control system, Git is one of the most important tools in modern software development. Whether in a day-to-day software development job or as an open source contributor, there is almost no way around Git when collaborating on projects in a team.

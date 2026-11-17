@@ -5,6 +5,27 @@
 	export let data;
 
 	const { content, created, slug, summary, keywords, title, updated } = data;
+
+	// Delegate clicks on the article so clicking anywhere on a heading scrolls
+	// to it, mirroring its '#' autolink anchor. Setting the hash triggers the
+	// same native scroll and URL update the anchor would.
+	function scrollToHeadingOnClick(node: HTMLElement) {
+		function handleClick(event: MouseEvent) {
+			const heading = (event.target as HTMLElement).closest('h2, h3');
+
+			if (heading?.id) {
+				location.hash = heading.id;
+			}
+		}
+
+		node.addEventListener('click', handleClick);
+
+		return {
+			destroy() {
+				node.removeEventListener('click', handleClick);
+			}
+		};
+	}
 </script>
 
 <svelte:head>
@@ -27,7 +48,7 @@
 	/>
 </svelte:head>
 
-<article>
+<article use:scrollToHeadingOnClick>
 	<h1>{title}</h1>
 
 	<div>

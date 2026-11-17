@@ -67,6 +67,7 @@ small {
 
 @include for(tablet-and-up) {
 	:where(h2, h3) {
+		cursor: pointer;
 		position: relative;
 
 		a[aria-hidden] {

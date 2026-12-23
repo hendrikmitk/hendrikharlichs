@@ -46,6 +46,20 @@ test.describe('Mobile Navigation', () => {
 		await expect(page.locator('.hamburger')).not.toHaveClass(/is-active/);
 	});
 
+	test('header stays visible and menu opens after scrolling', async ({
+		page
+	}) => {
+		await page.goto('/resume');
+		await page.evaluate(() => window.scrollTo(0, 1500));
+		await expect(
+			page.getByRole('heading', { name: 'Experience' })
+		).not.toBeInViewport();
+
+		await expect(page.locator('header a[title="Logo"]')).toBeInViewport();
+		await page.locator('.hamburger').click();
+		await expect(page.getByRole('link', { name: 'Notes' })).toBeInViewport();
+	});
+
 	test('menu closes on window resize to desktop', async ({ page }) => {
 		await page.goto('/');
 

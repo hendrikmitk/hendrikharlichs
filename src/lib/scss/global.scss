@@ -8,6 +8,10 @@
 	font-family: var(--font--default);
 	font-size: 1rem;
 	line-height: 1.5;
+
+	@include abstracts.for(phone-only) {
+		scroll-padding-top: 5rem; // Keep heading links clear of the sticky header
+	}
 }
 
 body {

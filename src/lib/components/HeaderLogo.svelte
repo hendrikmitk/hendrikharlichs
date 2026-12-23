@@ -18,7 +18,7 @@
 		height: 24px;
 		width: auto;
 
-		transition: all 0.4s ease-in-out;
+		transition: all 0.3s ease-in-out;
 
 		&.inverted {
 			color: var(--color--mobile-header-text);

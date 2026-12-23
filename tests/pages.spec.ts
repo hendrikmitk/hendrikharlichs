@@ -34,7 +34,7 @@ test.describe('Core Pages', () => {
 		const jobs = page.locator('.job');
 		await expect(jobs.first()).toBeVisible();
 		await expect(jobs.first().locator('h2')).toBeVisible();
-		await expect(jobs.first().locator('h3')).toBeVisible();
+		await expect(jobs.first().locator('h3').first()).toBeVisible();
 	});
 
 	test('imprint page loads', async ({ page }) => {

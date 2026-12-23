@@ -5,20 +5,20 @@ export const jobs: Employer[] = [
 		company: 'awork',
 		positions: [
 			{
-				dateBegin: '2025-05',
+				dateBegin: '2026-07',
 				dateEnd: undefined,
 				description:
-					'Working on product features and experiments to improve conversion, activation, and retention in a SaaS product — with a strong focus on frontend engineering and AI-assisted full-stack development.',
+					'Taking product features from the first idea to production across frontend and backend, working closely with product, design, and business stakeholders to ship solutions customers actually use.',
 				duties: [
+					'Ownership of features end to end, from problem framing to production and maintenance',
 					'Development of scalable product features in a large, modern Angular 20+ application',
-					'Contribution to full-stack features, backend logic, and API changes using C# and .NET',
-					'Collaboration with product, marketing, and sales on high-impact growth opportunities',
-					'Implementation of A/B tests, onboarding improvements, and conversion-focused flows',
+					'Contribution to backend logic, API changes, and full-stack features using C# and .NET',
+					'Collaboration with product, design, and business stakeholders on scope and success criteria',
 					'Thoughtful use of AI-assisted tools for implementation, refactoring, and code quality',
 					'Exposure to CI/CD workflows using GitHub Actions and Azure-based Kubernetes setups',
 					'Building automations to optimize internal workflows and improve product processes'
 				],
-				jobTitle: 'Full-Stack Engineer (Growth)',
+				jobTitle: 'Product Engineer',
 				location: 'Hamburg, hybrid',
 				skills: [
 					{
@@ -38,7 +38,44 @@ export const jobs: Employer[] = [
 						highlight: false
 					},
 					{
+						label: 'Coding Agents',
+						highlight: false
+					},
+					{
 						label: 'GitHub Actions',
+						highlight: false
+					}
+				]
+			},
+			{
+				dateBegin: '2025-05',
+				dateEnd: '2026-06',
+				description:
+					'Working on product features and experiments to improve conversion, activation, and retention across the trial-to-subscription journey of a SaaS product, combining frontend engineering, backend development, and growth-focused product work.',
+				duties: [
+					'Delivery of onboarding improvements and conversion-focused product flows in Angular 20+',
+					'Implementation of A/B tests and the technical foundation for growth experimentation',
+					'Contribution to backend logic, API changes, and full-stack features using C# and .NET',
+					'Collaboration with product, marketing, and sales on high-impact growth opportunities',
+					'Thoughtful use of AI-assisted tools for implementation, refactoring, and code quality'
+				],
+				jobTitle: 'Full-Stack Engineer (Growth)',
+				location: 'Hamburg, hybrid',
+				skills: [
+					{
+						label: 'Angular',
+						highlight: true
+					},
+					{
+						label: 'TypeScript',
+						highlight: true
+					},
+					{
+						label: 'A/B Testing',
+						highlight: false
+					},
+					{
+						label: 'C# + .NET',
 						highlight: false
 					},
 					{

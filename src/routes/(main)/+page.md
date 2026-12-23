@@ -1,6 +1,7 @@
 <script>
 	import { siteTitle } from '#lib/config.ts';
-	import { description } from '#lib/data/index.ts';
+	import { description, homeStructuredData } from '#lib/data/index.ts';
+	import { serializeJsonLd } from '#lib/utils/index.ts';
 </script>
 
 <svelte:head>
@@ -14,6 +15,7 @@
 <meta name="twitter:title" content="Home | { siteTitle }" />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content="https://hendrikharlichs.de/share.png" />
+{@html serializeJsonLd(homeStructuredData)}
 </svelte:head>
 
 # Hi, I am Hendrik Harlichs.

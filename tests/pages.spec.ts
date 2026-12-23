@@ -41,4 +41,27 @@ test.describe('Core Pages', () => {
 		await page.goto('/imprint');
 		await expect(page.locator('h1')).toContainText('Impressum');
 	});
+
+	test('home and post pages include structured data', async ({ page }) => {
+		const readJsonLd = async () =>
+			JSON.parse(
+				(await page
+					.locator('script[type="application/ld+json"]')
+					.textContent()) ?? ''
+			);
+
+		await page.goto('/');
+		const home = await readJsonLd();
+		const types = home['@graph'].map(
+			(node: { '@type': string }) => node['@type']
+		);
+		expect(types).toEqual(['WebSite', 'Person']);
+
+		await page.goto('/notes');
+		await page.locator('article a').first().click();
+		await expect(page).toHaveURL(/\/notes\/.+/);
+		const post = await readJsonLd();
+		expect(post['@type']).toBe('BlogPosting');
+		expect(post.headline).toBe(await page.locator('article h1').textContent());
+	});
 });
